@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Đoàn Việt Quang — Portfolio</title>
+  <meta name="description" content="Portfolio cá nhân — Đoàn Việt Quang. Kỹ năng, dự án, kinh nghiệm và liên hệ." />
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-inner">
+      <div class="brand">
+        <div class="logo" aria-hidden>VQ</div>
+        <div>
+          <h1>Đoàn Việt Quang</h1>
+          <div style="font-size:12px;color:var(--muted)">Kỹ sư phần mềm • Backend & Systems</div>
+        </div>
+      </div>
+      <nav aria-label="Chuyển hướng chính">
+        <div class="nav-links">
+          <a href="#about">Giới thiệu</a>
+          <a href="#skills">Kỹ năng</a>
+          <a href="#projects">Dự án</a>
+          <a href="#experience">Kinh nghiệm</a>
+          <a href="#contact">Liên hệ</a>
+          <a class="cta-download" href="/resume.pdf" download>📄 Tải CV</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-card">
+        <div class="intro">Xin chào, tôi là</div>
+        <h2 class="name">Đoàn Việt Quang <span style="font-weight:500;color:var(--muted);font-size:16px">(Cá)</span></h2>
+        <div class="role">Kỹ sư phần mềm • Hệ thống & Quản lý bộ nhớ</div>
+        <p class="bio">Tôi xây dựng hệ thống backend bền vững, tối ưu bộ nhớ và hiệu năng. Tôi làm việc với C++, Go, và các hệ thống phân tán — thích thiết kế kiến trúc sạch, đo lường và tối ưu hóa.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">Xem dự án</a>
+          <a class="btn btn-ghost" href="mailto:việt.quang@example.com">✉️ Gửi email</a>
+        </div>
+
+        <div style="margin-top:22px;display:flex;gap:12px;flex-wrap:wrap">
+        </div>
+
+      </div>
+
+      <aside class="profile-card">
+        <div class="avatar"><img src="assets/profile-image.png" alt="Ảnh đại diện" style="width:100%;height:100%;object-fit:cover;border-radius:12px"/></div>
+        <div class="stats">
+          <div class="stat"><span style="color:var(--muted);font-size:12px">Hoạt động</span><strong>Open for work</strong></div>
+          <div class="stat"><span style="color:var(--muted);font-size:12px">Địa điểm</span><strong>Việt Nam</strong></div>
+          <div class="stat"><span style="color:var(--muted);font-size:12px">Ngôn ngữ</span><strong>Tiếng Việt, Tiếng Anh</strong></div>
+        </div>
+        <div class="socials" aria-hidden>
+          <a href="#">GitHub</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">Twitter</a>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <h3 class="section-title">Giới thiệu ngắn</h3>
+      <div class="card" style="display:flex;gap:18px;align-items:flex-start">
+        <div style="flex:1">
+          <p>Tôi là kỹ sư phần mềm tập trung vào hiệu năng và quản lý bộ nhớ cho hệ thống quy mô lớn. Tôi thích xây dựng hệ thống có thể quan sát được (observable), dễ bảo trì và tối ưu chi phí vận hành.</p>
+          <ul style="color:var(--muted);padding-left:18px">
+            <li>Thích làm việc với C++ (low-level), Go và hệ thống phân tán</li>
+            <li>Kinh nghiệm tối ưu hoá bộ nhớ, profiling, GC tuning</li>
+            <li>Thiết kế API, CI/CD, viết test tự động và đo lường hiệu năng</li>
+          </ul>
+        </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <h3 class="section-title">Kỹ năng</h3>
+      <div class="grid-3">
+        <div class="card">
+          <h4 style="margin-top:0">Kỹ năng chính</h4>
+          <div class="skill">
+            <div class="label"><span>C++</span><span>95%</span></div>
+            <div class="bar"><i style="width:95%"></i></div>
+          </div>
+          <div class="skill">
+            <div class="label"><span>Memory Management</span><span>94%</span></div>
+            <div class="bar"><i style="width:94%"></i></div>
+          </div>
+          <div class="skill">
+            <div class="label"><span>Distributed Systems</span><span>88%</span></div>
+            <div class="bar"><i style="width:88%"></i></div>
+          </div>
+        </div>
+        <div class="card">
+          <h4 style="margin-top:0">DevOps & Tools</h4>
+          <div class="skill"><div class="label"><span>Docker / Kubernetes</span><span>80%</span></div><div class="bar"><i style="width:80%"></i></div></div>
+          <div class="skill"><div class="label"><span>CI/CD</span><span>82%</span></div><div class="bar"><i style="width:82%"></i></div></div>
+          <div class="skill"><div class="label"><span>Prometheus / Grafana</span><span>76%</span></div><div class="bar"><i style="width:76%"></i></div></div>
+        </div>
+        <div class="card">
+          <h4 style="margin-top:0">Ngôn ngữ</h4>
+          <div class="skill"><div class="label"><span>Tiếng Việt</span><span>Native</span></div><div class="bar"><i style="width:100%"></i></div></div>
+          <div class="skill"><div class="label"><span>Tiếng Anh</span><span>Advanced</span></div><div class="bar"><i style="width:80%"></i></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <h3 class="section-title">Dự án tiêu biểu</h3>
+      <div class="projects-grid">
+        <article class="project card">
+          <div class="thumb">Hệ thống cache phân tán</div>
+          <div class="meta">
+            <h4 style="margin:0">Distributed Cache (C++)</h4>
+            <p style="color:var(--muted);font-size:13px;margin-top:8px">Thiết kế và tối ưu bộ nhớ cho hệ thống cache quy mô lớn, giảm 40% chi phí RAM.</p>
+            <div class="tags"><span class="tag">C++</span><span class="tag">Redis</span><span class="tag">Profiling</span></div>
+          </div>
+        </article>
+
+        <article class="project card">
+          <div class="thumb">Hệ thống telemetry</div>
+          <div class="meta">
+            <h4 style="margin:0">Observability Platform</h4>
+            <p style="color:var(--muted);font-size:13px;margin-top:8px">Xây dựng pipeline thu thập metrics, tracing và dashboards cho ứng dụng critical.</p>
+            <div class="tags"><span class="tag">Prometheus</span><span class="tag">Grafana</span></div>
+          </div>
+        </article>
+
+        <article class="project card">
+          <div class="thumb">CLI tool</div>
+          <div class="meta">
+            <h4 style="margin:0">Memory Profiler</h4>
+            <p style="color:var(--muted);font-size:13px;margin-top:8px">Công cụ profiler giúp phát hiện leaks và hotspots, tích hợp CI để chặn regression.</p>
+            <div class="tags"><span class="tag">C++</span><span class="tag">CI</span></div>
+          </div>
+        </article>
+
+        <article class="project card">
+          <div class="thumb">Ứng dụng nội bộ</div>
+          <div class="meta">
+            <h4 style="margin:0">Internal Ops Dashboard</h4>
+            <p style="color:var(--muted);font-size:13px;margin-top:8px">Dashboard quản lý deploy và trạng thái hệ thống, giảm mean-time-to-detect.</p>
+            <div class="tags"><span class="tag">Go</span><span class="tag">React</span></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience">
+      <h3 class="section-title">Kinh nghiệm</h3>
+      <div class="timeline">
+        <div class="item">
+          <div style="font-weight:800">Senior Software Engineer — Công ty A</div>
+          <div style="color:var(--muted);font-size:13px">2021 — Nay</div>
+          <p style="margin:8px 0 0;color:var(--muted)">Dẫn dắt tối ưu hóa hệ thống, giải quyết bottleneck, tối ưu memory và latency cho dịch vụ core.</p>
+        </div>
+        <div class="item">
+          <div style="font-weight:800">Software Engineer — Công ty B</div>
+          <div style="color:var(--muted);font-size:13px">2018 — 2021</div>
+          <p style="margin:8px 0 0;color:var(--muted)">Phát triển backend, viết module tối ưu và tham gia thiết kế kiến trúc microservices.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h3 class="section-title">Liên hệ</h3>
+      <div class="card" style="display:flex;gap:16px;flex-wrap:wrap">
+        <div style="flex:1;min-width:280px">
+          <p style="color:var(--muted)">Bạn có thể gửi email trực tiếp hoặc dùng form bên cạnh. Thay đường dẫn CV ở header thành file thực tế để người xem tải xuống.</p>
+          <p style="margin:14px 0 0"><strong>Email:</strong> viet.quang@example.com</p>
+          <p><strong>Điện thoại:</strong> +84 9xx xxx xxx</p>
+        </div>
+        <form style="flex:1;min-width:300px" onsubmit="return submitForm(event)">
+          <div class="contact-form">
+            <input class="input" placeholder="Tên" aria-label="Tên" required />
+            <input class="input" placeholder="Email" type="email" aria-label="Email" required />
+            <input class="input" placeholder="Chủ đề" aria-label="Chủ đề" style="grid-column:span 2" />
+            <textarea placeholder="Nội dung" aria-label="Nội dung" style="grid-column:span 2"></textarea>
+          </div>
+          <div style="display:flex;gap:8px;margin-top:12px">
+            <button class="btn btn-primary" type="submit">Gửi tin nhắn</button>
+            <button class="btn btn-ghost" type="reset">Xóa</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div style="color:var(--muted)">© 2025 Đoàn Việt Quang — All rights reserved.</div>
+        <div style="display:flex;gap:10px">
+          <a href="#">Terms</a>
+          <a href="#">Privacy</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- ---------- Scripts: simple UI interactions & animations ---------- -->
+  <script src="script.js"></script>
+</body>
+</html>
